@@ -1,0 +1,7 @@
+const path = require("node:path");
+
+module.exports = {
+  config: path.join(__dirname, "src", "config", "database.js"),
+  "migrations-path": path.join(__dirname, "src", "migrations"),
+  "seeders-path": path.join(__dirname, "src", "seeders"),
+};
